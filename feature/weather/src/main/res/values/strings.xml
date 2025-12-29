@@ -1,0 +1,11 @@
+<resources>
+    <string name="feature_weather_select_city">Select City</string>
+    <string name="feature_weather_load_failed">Failed to load data</string>
+    <string name="feature_weather_network_error">Network error</string>
+    <string name="feature_weather_unknown_error">Unknown error</string>
+    <string name="feature_weather_hourly_forecast_title">Every 3 Hours Forecast</string>
+    <string name="feature_weather_icon_placeholder_text">Icon\n%1$s</string>
+    <string name="feature_weather_unknown_weather">Unknown</string>
+    <string name="feature_weather_temp_range">H: %1$d°  L: %2$d°</string>
+    <string name="feature_weather_temp_degree">%1$d°</string>
+</resources>
